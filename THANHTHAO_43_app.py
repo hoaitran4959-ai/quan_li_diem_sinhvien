@@ -85,6 +85,6 @@ st.pyplot(fig)
 # 5. Chân trang chữ nhỏ (sửa Họ tên và MSSV thật trước khi nộp)
 st.markdown(
     "<p style='font-size: 12px; color: gray; text-align: center; margin-top: 2rem;'>"
-    "Người tạo ứng dụng: Nguyễn Văn A - MSSV: 12345678</p>",
+    "Người tạo ứng dụng: Trần Thị Thanh Thảo - MSSV: 051308003606</p>",
     unsafe_allow_html=True,
 )
